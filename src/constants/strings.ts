@@ -7,10 +7,12 @@ export const strings = {
   FULL_TIME: 'Full-time',
   PART_TIME: 'Part-time',
   INTERNSHIP: 'Internship',
+  DFW_REMOTE: 'Dallas-Fort Worth Metroplex • Remote',
   ALCON: 'Alcon',
   ALCON_DATES: 'May 2025 - Dec 2026',
   ALCON_TITLE: 'Principal I, Software Engineer',
-  DFW_REMOTE: 'Dallas-Fort Worth Metroplex • Remote',
+  ALCON_DESCRIPTION:
+    'I built enterprise tools in React, TypeScript, Redux, and Kotlin that let large eye care organizations manage 500+ practices from one account. I led a team of developers, coordinated closely with product and stakeholders to shape requirements, and wrote Python reports that showed how our features were being used and the value they brought.',
   HOYLU: 'Hoylu',
   HOYLU_DATES: 'Oct 2018 - Mar 2025',
   PHILLY_REMOTE: 'Greater Philadelphia • Remote',
@@ -18,7 +20,7 @@ export const strings = {
   HOYLU_TITLE_LATEST: 'Lead Software Engineer',
   HOYLU_TITLE_LATEST_DATES: 'Mar 2023 - Mar 2025',
   HOYLU_TITLE_LATEST_DESCRIPTION:
-    'I lead a talented team of developers and collaborate closely with key stakeholders to identify specialized requirements for our development projects. In addition, I am hands-on in developing, deploying, and resolving issues within ReactJS, Python, and Kotlin applications. I also support team members through pair programming and make crucial decisions on project tools and technologies.',
+    'In this role, I worked as a contractor for Alcon before joining them full-time. I led a talented team of developers and partnered closely with key stakeholders to identify specialized requirements for our projects. I was also hands-on, developing, deploying, and troubleshooting React, Python, and Kotlin applications across web, Android, and iOS. I supported teammates through pair programming and made key decisions on project tools and technologies.',
   HOYLU_TITLE_THIRD: 'Software Engineer II',
   HOYLU_TITLE_THIRD_DATES: 'Jul 2022 - Mar 2023',
   HOYLU_TITLE_THIRD_DESCRIPTION:

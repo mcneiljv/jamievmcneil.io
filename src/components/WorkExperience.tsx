@@ -27,8 +27,8 @@ const WorkExperience = () => (
         <Position
           title={strings.ALCON_TITLE}
           location={strings.DFW_REMOTE}
-          description={strings.QUADSIMIA_DESCRIPTION}
-          skills={['HTML', 'CSS', 'PHP', 'MySQL', 'WordPress']}
+          description={strings.ALCON_DESCRIPTION}
+          skills={['React', 'TypeScript', 'Redux', 'MongoDB', 'Python', 'Kotlin']}
         />
       </Positions>
     </Company>
@@ -53,7 +53,7 @@ const WorkExperience = () => (
           dates={strings.HOYLU_TITLE_LATEST_DATES}
           location={strings.PHILLY_REMOTE}
           description={strings.HOYLU_TITLE_LATEST_DESCRIPTION}
-          skills={['React.js', 'TypeScript', 'Redux', 'MongoDB', 'Python', 'Kotlin']}
+          skills={['React', 'TypeScript', 'Redux', 'MongoDB', 'Python', 'Kotlin']}
         />
 
         <Position
