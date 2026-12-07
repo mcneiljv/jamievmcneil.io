@@ -1,7 +1,7 @@
 import { useContext, useState } from 'react';
 import { Box, Button, GlobalStyles, Typography, useTheme } from '@mui/material';
 import WavingHandIcon from '@mui/icons-material/WavingHand';
-import Jamie from './assets/images/jamie.jpg';
+import Headshot from './assets/images/headshot.jpg';
 import { strings } from './constants/strings';
 import { MarginLayout } from './components/layout';
 import { ThemeWrapperContext } from './components/ThemeWrapper';
@@ -54,7 +54,7 @@ const App = () => {
         <HeadshotIntroContainer>
           <HeadshotContainer
             alt="Jamie McNeil Headshot"
-            src={Jamie}
+            src={Headshot}
             sx={{ width: 130, height: 130 }}
           />
 

@@ -13,6 +13,30 @@ const WorkExperience = () => (
       <div>
         <CompanyTitle>
           <Typography variant="h6" component="h3">
+            {strings.ALCON}
+          </Typography>
+          <Typography variant="body1" component="p">
+            {strings.ALCON_DATES}
+          </Typography>
+          <Typography variant="body1" component="p">
+            {strings.FULL_TIME}
+          </Typography>
+        </CompanyTitle>
+      </div>
+      <Positions>
+        <Position
+          title={strings.ALCON_TITLE}
+          location={strings.DFW_REMOTE}
+          description={strings.ALCON_DESCRIPTION}
+          skills={['React', 'TypeScript', 'Redux', 'MongoDB', 'Python', 'Kotlin']}
+        />
+      </Positions>
+    </Company>
+
+    <Company>
+      <div>
+        <CompanyTitle>
+          <Typography variant="h6" component="h3">
             {strings.HOYLU}
           </Typography>
           <Typography variant="body1" component="p">
@@ -27,15 +51,15 @@ const WorkExperience = () => (
         <Position
           title={strings.HOYLU_TITLE_LATEST}
           dates={strings.HOYLU_TITLE_LATEST_DATES}
-          location={strings.HOYLU_LOCATION_PHILLY}
+          location={strings.PHILLY_REMOTE}
           description={strings.HOYLU_TITLE_LATEST_DESCRIPTION}
-          skills={['React.js', 'TypeScript', 'Redux', 'MongoDB', 'Python', 'Kotlin']}
+          skills={['React', 'TypeScript', 'Redux', 'MongoDB', 'Python', 'Kotlin']}
         />
 
         <Position
           title={strings.HOYLU_TITLE_THIRD}
           dates={strings.HOYLU_TITLE_THIRD_DATES}
-          location={strings.HOYLU_LOCATION_PHILLY}
+          location={strings.PHILLY_REMOTE}
           description={strings.HOYLU_TITLE_THIRD_DESCRIPTION}
           skills={['React.js', 'TypeScript', 'Redux', 'MongoDB', 'Python', 'Kotlin']}
         />
@@ -43,7 +67,7 @@ const WorkExperience = () => (
         <Position
           title={strings.HOYLU_TITLE_SECOND}
           dates={strings.HOYLU_TITLE_SECOND_DATES}
-          location={strings.HOYLU_LOCATION_PHILLY}
+          location={strings.PHILLY_REMOTE}
           description={strings.HOYLU_TITLE_SECOND_DESCRIPTION}
           skills={['React.js', 'Redux', 'Cordova', 'Android Studio', 'Xcode']}
         />

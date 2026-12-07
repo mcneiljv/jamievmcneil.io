@@ -7,14 +7,20 @@ export const strings = {
   FULL_TIME: 'Full-time',
   PART_TIME: 'Part-time',
   INTERNSHIP: 'Internship',
+  DFW_REMOTE: 'Dallas-Fort Worth Metroplex • Remote',
+  ALCON: 'Alcon',
+  ALCON_DATES: 'May 2025 - Dec 2026',
+  ALCON_TITLE: 'Principal I, Software Engineer',
+  ALCON_DESCRIPTION:
+    'I built enterprise tools in React, TypeScript, Redux, and Kotlin that let large eye care organizations manage 500+ practices from one account. I led a team of developers, coordinated closely with product and stakeholders to shape requirements, and wrote Python reports that showed how our features were being used and the value they brought.',
   HOYLU: 'Hoylu',
   HOYLU_DATES: 'Oct 2018 - Mar 2025',
-  HOYLU_LOCATION_PHILLY: 'Greater Philadelphia • Remote',
+  PHILLY_REMOTE: 'Greater Philadelphia • Remote',
   HOYLU_LOCATION_ORLANDO: 'Orlando, FL • Hybrid',
   HOYLU_TITLE_LATEST: 'Lead Software Engineer',
   HOYLU_TITLE_LATEST_DATES: 'Mar 2023 - Mar 2025',
   HOYLU_TITLE_LATEST_DESCRIPTION:
-    'I lead a talented team of developers and collaborate closely with key stakeholders to identify specialized requirements for our development projects. In addition, I am hands-on in developing, deploying, and resolving issues within ReactJS, Python, and Kotlin applications. I also support team members through pair programming and make crucial decisions on project tools and technologies.',
+    'In this role, I worked as a contractor for Alcon before joining them full-time. I led a talented team of developers and partnered closely with key stakeholders to identify specialized requirements for our projects. I was also hands-on, developing, deploying, and troubleshooting React, Python, and Kotlin applications across web, Android, and iOS. I supported teammates through pair programming and made key decisions on project tools and technologies.',
   HOYLU_TITLE_THIRD: 'Software Engineer II',
   HOYLU_TITLE_THIRD_DATES: 'Jul 2022 - Mar 2023',
   HOYLU_TITLE_THIRD_DESCRIPTION:
@@ -51,12 +57,21 @@ export const strings = {
   SUNY_EDU_DESCRIPTION:
     'This program focused on all aspects of digital information design and communication: designing, planning, organizing, writing and deploying digital media including games, social, personal and professional media.',
   SIDE_PROJECTS: 'Side Projects',
-  LINGUIST: 'Linguist',
-  LINGUIST_DATES: '2022 - Present',
-  MOBILE_APP: 'React Native Mobile App',
-  LINGUIST_DESCRIPTION:
-    "Linguist is a passion project of mine that I've been developing for enjoyment. Crafted using React Native, Expo, and Firebase, it's a mobile application designed to streamline connections between freelance translators and travelers in need of language support native to their destination.",
-  LINGUIST_REPO: 'Check out the Linguist repo',
+  GAME_DEV: 'Game Development',
+  GAME_DEV_DATES: 'September 2026 - Present',
+  BELLAS_DAY_OUT: "Bella's Day Out",
+  BELLAS_DAY_OUT_DESCRIPTION:
+    'A one-button arcade game built with Godot 4 and GDScript. Guide Bella, a determined dachshund, through the forest as she weaves between bones in this Flappy Bird-inspired challenge. Inspired by my own dachshund, Bella, who proves that short legs are no obstacle to big dreams.',
+  BELLAS_DAY_OUT_ITCH: 'Play it in your browser on itch.io',
+  MISC_GODOT_PROJECTS: 'Misc. Godot Engine Projects',
+  GAME_DEV_DESCRIPTION:
+    "In my free time, I design and build small games in Godot using GDScript. I create the pixel art in Aseprite and compose the music in FL Studio, then release the finished games on itch.io. It's a creative outlet that pulls together my love of programming, art, and music.",
+  GAME_DEV_TAG_GITHUB: 'Check out my current projects',
+  PIXEL_ART: 'Pixel Art',
+  MISC_PIXEL_ART: 'Misc. Pixel Art',
+  PIXEL_ART_DESCRIPTION:
+    "Alongside my development work, I create original pixel art in Aseprite for fun. I share these standalone pieces on Lospec, and I'm continuing to grow the collection with new work.",
+  PIXEL_ART_LOSPEC: 'Check out my pixel art',
   SOCIAL: 'Social',
   EMAIL: 'Email',
   EMAIL_ADDRESS: 'jamievmcneil@gmail.com',
