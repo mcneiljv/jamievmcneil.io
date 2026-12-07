@@ -1,9 +1,8 @@
 export const strings = {
   HELLO: "Hello, I'm Jamie",
-  FRONTEND_SOFTWARE_DEVELOPER: 'Front-End Software Developer from the City of Brotherly Love 🔔',
   GET_IN_TOUCH: 'Get In Touch',
   ABOUT:
-    'I am an experienced React developer with a deep understanding of UI design, state management, and mobile applications.',
+    "I'm Jamie, a front-end developer building clear, human-friendly software. These days I'm focused on work that helps people, and I make Godot games on the side. 🎮",
   WORK_EXPERIENCE: 'Work Experience',
   FULL_TIME: 'Full-time',
   PART_TIME: 'Part-time',

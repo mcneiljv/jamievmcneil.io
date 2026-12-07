@@ -59,8 +59,6 @@ const App = () => {
           />
 
           <Box sx={{ my: 2 }}>
-            <Typography sx={{ mb: 2 }}>{strings.FRONTEND_SOFTWARE_DEVELOPER}</Typography>
-
             <Typography sx={{ mb: 2 }}>{strings.ABOUT}</Typography>
 
             <Button
