@@ -57,12 +57,21 @@ export const strings = {
   SUNY_EDU_DESCRIPTION:
     'This program focused on all aspects of digital information design and communication: designing, planning, organizing, writing and deploying digital media including games, social, personal and professional media.',
   SIDE_PROJECTS: 'Side Projects',
-  LINGUIST: 'Linguist',
-  LINGUIST_DATES: '2022 - Present',
-  MOBILE_APP: 'React Native Mobile App',
-  LINGUIST_DESCRIPTION:
-    "Linguist is a passion project of mine that I've been developing for enjoyment. Crafted using React Native, Expo, and Firebase, it's a mobile application designed to streamline connections between freelance translators and travelers in need of language support native to their destination.",
-  LINGUIST_REPO: 'Check out the Linguist repo',
+  GAME_DEV: 'Game Development',
+  GAME_DEV_DATES: 'September 2026 - Present',
+  BELLAS_DAY_OUT: "Bella's Day Out",
+  BELLAS_DAY_OUT_DESCRIPTION:
+    'A one-button arcade game built with Godot 4 and GDScript. Guide Bella, a determined dachshund, through the forest as she weaves between bones in this Flappy Bird-inspired challenge. Inspired by my own dachshund, Bella, who proves that short legs are no obstacle to big dreams.',
+  BELLAS_DAY_OUT_ITCH: 'Play it in your browser on itch.io',
+  MISC_GODOT_PROJECTS: 'Misc. Godot Engine Projects',
+  GAME_DEV_DESCRIPTION:
+    "In my free time, I design and build small games in Godot using GDScript. I create the pixel art in Aseprite and compose the music in FL Studio, then release the finished games on itch.io. It's a creative outlet that pulls together my love of programming, art, and music.",
+  GAME_DEV_TAG_GITHUB: 'Check out my current projects',
+  PIXEL_ART: 'Pixel Art',
+  MISC_PIXEL_ART: 'Misc. Pixel Art',
+  PIXEL_ART_DESCRIPTION:
+    "Alongside my development work, I create original pixel art in Aseprite for fun. I share these standalone pieces on Lospec, and I'm continuing to grow the collection with new work.",
+  PIXEL_ART_LOSPEC: 'Check out my pixel art',
   SOCIAL: 'Social',
   EMAIL: 'Email',
   EMAIL_ADDRESS: 'jamievmcneil@gmail.com',
