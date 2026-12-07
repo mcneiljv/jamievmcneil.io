@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT) [![Netlify Status](https://api.netlify.com/api/v1/badges/6f2a25c5-bbbb-4831-a965-1ec4bd011d97/deploy-status)](https://app.netlify.com/sites/melodic-duckanoo-a05ac5/deploys)
 
-My personal website running on React.js/TypeScript.
+My personal website developed with React, TypeScript, and MUI. Check it out at [jamievmcneil.io](https://www.jamievmcneil.io)!
 
 ## Run
 
